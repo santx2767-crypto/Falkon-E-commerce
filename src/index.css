@@ -1,0 +1,25 @@
+/* CSS global (mantido simples) */
+
+body{
+  margin:0;
+  background:#f2f2f2;
+}
+
+h1,h2{
+  margin: 0 0 10px;
+}
+
+.error{
+  background: #fff4f4;
+  border: 1px solid #ffd0d0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.success{
+  background: #f0fff0;
+  border: 1px solid #b9f6b9;
+  padding: 10px;
+  border-radius: 6px;
+}
+

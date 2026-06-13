@@ -1,0 +1,47 @@
+.page{
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+}
+
+.card{
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  padding: 14px;
+  border-radius: 8px;
+  margin-top: 12px;
+}
+
+.desc{
+  background: #fafafa;
+  border: 1px solid #efefef;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.btn{
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: #222;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn.secondary{
+  background: #eee;
+  color: #111;
+}
+
+.error{
+  color: #b00020;
+}
+
+.success{
+  color: #0a7a0a;
+  font-weight: bold;
+}
+
